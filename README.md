@@ -17,6 +17,10 @@ To try it in a browser instead, run `npm run web`.
 
 Any 4 digits unlock the app. Face ID needs a standalone or development build; in Expo Go, use the keypad.
 
+## Web page version (iPhone only, no computer)
+
+`npm run build:page` packs the whole app into one file, `dist/page/index.html`, that can be hosted anywhere.
+
 ## Where things are
 
 - `src/lib/bank.ts`: money rules, demo data, search and spending totals

@@ -10,7 +10,7 @@
     "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.skydivebank" },
     "web": { "favicon": "./assets/favicon.png", "output": "single" },
     "plugins": [
-      "expo-router",
+      ["expo-router", { "asyncRoutes": false }],
       ["expo-local-authentication", { "faceIDPermission": "Use Face ID to unlock this demo app." }]
     ]
   }
