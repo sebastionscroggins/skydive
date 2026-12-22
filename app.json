@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Skydive Bank",
+    "slug": "skydive-bank",
+    "scheme": "skydivebank",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.skydivebank" },
+    "web": { "favicon": "./assets/favicon.png", "output": "single" },
+    "plugins": [
+      "expo-router",
+      ["expo-local-authentication", { "faceIDPermission": "Use Face ID to unlock this demo app." }]
+    ]
+  }
+}
