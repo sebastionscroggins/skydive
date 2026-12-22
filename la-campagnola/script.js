@@ -18,10 +18,16 @@ const HOLIDAYS = ['01-01', '12-24', '12-25', '12-31'];
 const label = h => h === 12 ? 'noon' : h === 24 ? 'midnight' : `${h - 12}pm`;
 const status = document.getElementById('status');
 const [opens, closes] = HOURS[day];
-status.textContent = HOLIDAYS.includes(today.slice(5)) ? 'Holiday hours may differ today. Call (609) 268-0600.'
+status.textContent = HOLIDAYS.includes(today.slice(5)) ? 'Holiday hours may differ today.'
   : hour < opens ? `Opens today at ${label(opens)}`
   : hour < closes ? `Open now until ${label(closes)}`
   : `Closed for the night. Opens tomorrow at ${label(HOURS[(day + 1) % 7][0])}`;
+if (HOLIDAYS.includes(today.slice(5))) {
+  const call = document.createElement('a');
+  call.href = 'tel:+16092680600';
+  call.textContent = 'Call (609) 268-0600';
+  status.append(' ', call);
+}
 status.hidden = false;
 document.querySelectorAll('.hours tr').forEach(r =>
   r.classList.toggle('today', r.dataset.days.split(' ').includes(String(day))));
