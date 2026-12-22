@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Campagnola | Italian restaurant and bar in Shamong, NJ</title>
+<meta name="description" content="Homemade Italian, steaks and seafood in Shamong, New Jersey, from the Sparacio family. See the menu, reserve a table or plan a party.">
+<meta name="theme-color" content="#F6B52E">
+<link rel="preload" href="fonts/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"La Campagnola","servesCuisine":["Italian","Steakhouse","Seafood"],"url":"https://la-campagnola.com/","telephone":"+1-609-268-0600","address":{"@type":"PostalAddress","streetAddress":"439 Oakshade Road","addressLocality":"Shamong","addressRegion":"NJ","postalCode":"08088","addressCountry":"US"},"openingHours":["Mo-Tu 16:00-23:00","We-Th 12:00-23:00","Fr-Sa 12:00-00:00","Su 12:00-23:00"],"acceptsReservations":true}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Holiday notices. Each one hides itself after its data-until date. -->
+<aside class="notices" aria-label="Holiday news">
+  <p data-until="2026-12-24">Buy $100 in gift cards, get a $20 card free through December 24.</p>
+  <p data-until="2026-12-24"><a href="menus/christmas-eve-2026.pdf">Christmas Eve menu</a></p>
+  <p data-until="2026-12-31"><a href="menus/new-years-eve-2026.pdf">New Year’s Eve menu</a></p>
+</aside>
+
+<header class="bar">
+  <a class="wordmark" href="#top">La Campagnola</a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#parties">Catering and parties</a>
+    <a href="#story">Our story</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn btn-dark" href="https://www.opentable.com/restref/client/?restref=102364">Reserve a table</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <h1>Come hungry.<br>We’ll set the table.</h1>
+    <p class="lede">Homemade Italian, steaks and seafood in Shamong, from Peter and Tony Sparacio.</p>
+    <div class="actions">
+      <a class="btn btn-red" href="https://www.opentable.com/restref/client/?restref=102364">Reserve a table</a>
+      <a class="btn btn-line" href="#menu">See the menu</a>
+    </div>
+    <p class="status" id="status" hidden></p>
+  </div>
+  <div class="table">
+    <figure class="main-plate">
+      <div class="plate"><img id="plate-img" src="images/plate-meatballs.webp" width="900" height="900" alt="Spaghetti and meatballs"></div>
+      <figcaption aria-live="polite"><span id="plate-name">Spaghetti and meatballs</span> <b id="plate-price">$25</b></figcaption>
+    </figure>
+    <div class="side-plates" role="group" aria-label="Choose a dish to look at">
+      <button aria-pressed="true" data-name="Spaghetti and meatballs" data-price="$25"><span class="plate"><img src="images/plate-meatballs.webp" width="900" height="900" alt="Spaghetti and meatballs"></span></button>
+      <button aria-pressed="false" data-name="Oceans garden" data-price="$36"><span class="plate"><img src="images/plate-oceans-garden.webp" width="900" height="900" alt="Oceans garden"></span></button>
+      <button aria-pressed="false" data-name="Black mussels" data-price="$16"><span class="plate"><img src="images/plate-mussels.webp" width="900" height="900" alt="Black mussels"></span></button>
+      <button aria-pressed="false" data-name="Bolognese" data-price="$28"><span class="plate"><img src="images/plate-bolognese.webp" width="900" height="900" alt="Bolognese"></span></button>
+      <button aria-pressed="false" data-name="Pepper crusted tuna" data-price="$37"><span class="plate"><img src="images/plate-tuna.webp" width="900" height="900" alt="Pepper crusted tuna"></span></button>
+    </div>
+  </div>
+</section>
+
+<section class="known" aria-labelledby="known-h">
+  <div class="known-lead">
+    <img src="images/prime-rib.webp" width="2000" height="916" alt="Sliced prime rib with roasted potatoes and rosemary" loading="lazy">
+    <div class="known-text">
+      <h2 id="known-h">Start with one of these three</h2>
+      <h3>Roasted prime rib sandwich <b>$19.50</b></h3>
+      <p>Our number one best seller. Tender sliced prime rib on a long Italian roll with provolone and horseradish sauce.</p>
+    </div>
+  </div>
+  <div class="known-pair">
+    <article>
+      <img src="images/garlic-steak.webp" width="1200" height="1600" alt="Sirloin topped with garlic butter in a cast iron skillet" loading="lazy">
+      <h3>Sizzling garlic steak <b>$41</b></h3>
+      <p>A 12oz sirloin in garlic butter, still sizzling in its cast iron skillet. Featured in South Jersey Magazine.</p>
+    </article>
+    <article>
+      <img src="images/pork-chop.webp" width="1200" height="1600" alt="Bone-in pork chop with sliced apples and brandy sauce" loading="lazy">
+      <h3>Prime pork chop <b>$35</b></h3>
+      <p>16oz, broiled on the bone, with Granny Smith apple brandy sauce. Ranked number one by the Courier Post.</p>
+    </article>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="menu-head">
+    <h2 id="menu-h">Menu</h2>
+    <div class="tabs" role="tablist" aria-label="Menus">
+      <button role="tab" id="t-dinner" aria-controls="p-dinner" aria-selected="true">Dinner</button>
+      <button role="tab" id="t-lunch" aria-controls="p-lunch" aria-selected="false" tabindex="-1">Lunch and bar</button>
+      <button role="tab" id="t-family" aria-controls="p-family" aria-selected="false" tabindex="-1">Family style</button>
+      <button role="tab" id="t-catering" aria-controls="p-catering" aria-selected="false" tabindex="-1">Catering</button>
+    </div>
+  </div>
+  <div role="tabpanel" id="p-dinner" aria-labelledby="t-dinner">
+    <div class="courses"><section class="course"><h3>Appetizers</h3><ul>
+<li><div class="row"><span class="dish">Antipasto</span><span class="price">19</span></div><p>Castelvetrano olives, sweet soppressata and aged provolone</p></li>
+<li><div class="row"><span class="dish">Bruschetta</span><span class="price">14</span></div><p>Fresh tomato and basil on crostini</p></li>
+<li><div class="row"><span class="dish">Steamed clams</span><span class="price">17</span></div><p>Red, white or fra diavolo sauce</p></li>
+<li><div class="row"><span class="dish">Prince Edward Island black mussels</span><span class="price">16</span></div><p>Red, white or fra diavolo sauce</p></li>
+<li><div class="row"><span class="dish">Shrimp wrapped in bacon</span><span class="price">18</span></div><p>Four fresh jumbo shrimp, honey mustard glaze</p></li>
+<li><div class="row"><span class="dish">Calamari fritti</span><span class="price">17</span></div><p>Our signature fried calamari, sweet and hot peppers, marinara and aioli</p></li>
+<li><div class="row"><span class="dish">Clams casino</span><span class="price">16</span></div><p>Homemade stuffed clams with bacon topping</p></li>
+<li><div class="row"><span class="dish">Baked Maryland crab dip</span><span class="price">19</span></div><p>Celery sticks and tortilla chips</p></li>
+<li><div class="row"><span class="dish">Spiedini</span><span class="price">16</span></div><p>Fresh baked loaf of herb-infused garlic bread stuffed with mozzarella</p></li>
+</ul></section>
+<section class="course"><h3>Soups and salads</h3><p class="note">Cup or bowl, small or large</p><ul>
+<li><div class="row"><span class="dish">Soup of the day</span><span class="price">6 / 9</span></div></li>
+<li><div class="row"><span class="dish">Pasta e fagioli</span><span class="price">6 / 9</span></div></li>
+<li><div class="row"><span class="dish">Crab du jour</span><span class="price">8 / 12</span></div></li>
+<li><div class="row"><span class="dish">French onion crock</span><span class="price">7 / 10</span></div></li>
+<li><div class="row"><span class="dish">Baby arugula salad</span><span class="price">6 / 9</span></div><p>Diced Roma tomatoes, shaved Parmesan, lemon vinaigrette</p></li>
+<li><div class="row"><span class="dish">Lettuce wedge</span><span class="price">6 / 9</span></div><p>Iceberg, bacon, fresh tomato, crumbled Gorgonzola</p></li>
+<li><div class="row"><span class="dish">Italian salad</span><span class="price">6 / 9</span></div><p>Kalamata olives, red onion, fresh tomatoes, salami</p></li>
+<li><div class="row"><span class="dish">Caesar salad</span><span class="price">5 / 8</span></div><p>Crisp romaine, house-made dressing, shaved Parmesan, fresh croutons</p></li>
+</ul></section>
+<section class="course"><h3>Italian classics</h3><ul>
+<li><div class="row"><span class="dish">Aglio e olio</span><span class="price">24</span></div><p>Fresh garlic, extra virgin olive oil, Parmigiano, your choice of pasta</p></li>
+<li><div class="row"><span class="dish">Pomodoro</span><span class="price">25</span></div><p>Plum tomato basil sauce, your choice of pasta</p></li>
+<li><div class="row"><span class="dish">Bolognese</span><span class="price">28</span></div><p>Ground sirloin, tomato sauce, basil</p></li>
+<li><div class="row"><span class="dish">Arrabbiata</span><span class="price">25</span></div><p>Spicy plum tomato basil sauce</p></li>
+<li><div class="row"><span class="dish">Eggplant parmigiana</span><span class="price">26</span></div></li>
+<li><div class="row"><span class="dish">Stuffed shells</span><span class="price">23</span></div></li>
+<li><div class="row"><span class="dish">Spaghetti and meatballs</span><span class="price">25</span></div></li>
+<li><div class="row"><span class="dish">Ravioli</span><span class="price">23</span></div></li>
+<li><div class="row"><span class="dish">Linguine in white clam sauce</span><span class="price">32</span></div></li>
+</ul></section>
+<section class="course"><h3>Signature pasta</h3><ul>
+<li><div class="row"><span class="dish">Baked tortellini</span><span class="price">29</span></div><p>Mild Italian sausage, mushrooms, lightly spicy marinara, melted provolone and mozzarella</p></li>
+<li><div class="row"><span class="dish">Ala Gorgonzola</span><span class="price">28</span></div><p>Diced chicken, mushroom, sundried tomatoes, Gorgonzola cream sauce</p></li>
+<li><div class="row"><span class="dish">Pasta Campagnola</span><span class="price">25</span></div><p>Sautéed prosciutto and onion, peas, light cream sauce</p></li>
+<li><div class="row"><span class="dish">Baked gnocchi</span><span class="price">26</span></div><p>Ricotta, tomato sauce, melted mozzarella</p></li>
+<li><div class="row"><span class="dish">Pasta con granchi</span><span class="price">40</span></div><p>Lump crabmeat in red, white or fra diavolo sauce</p></li>
+<li><div class="row"><span class="dish">Ravioli aurora</span><span class="price">34</span></div><p>Plum tomato, baby spinach, lump crabmeat, sherry blush sauce</p></li>
+<li><div class="row"><span class="dish">Chicken and broccoli Alfredo</span><span class="price">28</span></div><p>House-made Alfredo sauce</p></li>
+<li><div class="row"><span class="dish">Alla vodka</span><span class="price">25</span></div><p>Signature tomato blush sauce</p></li>
+</ul></section>
+<section class="course"><h3>Fresh seafood</h3><ul>
+<li><div class="row"><span class="dish">Jail Island salmon</span><span class="price">33</span></div><p>Sautéed spinach, orange ginger glaze</p></li>
+<li><div class="row"><span class="dish">Pescatore</span><span class="price">42</span></div><p>Shrimp, mussels, clams and crabmeat in red, white or fra diavolo sauce, your choice of pasta</p></li>
+<li><div class="row"><span class="dish">7 pepper crusted yellowfin tuna</span><span class="price">37</span></div><p>Tequila lime vinaigrette, toasted pistachio, potato and vegetables</p></li>
+<li><div class="row"><span class="dish">Crab cakes</span><span class="price">39</span></div><p>Lump crabmeat, potato and vegetables</p></li>
+<li><div class="row"><span class="dish">Oceans garden</span><span class="price">36</span></div><p>Jumbo shrimp, sea scallop, baby spinach, vodka blush sauce, your choice of pasta</p></li>
+<li><div class="row"><span class="dish">Shrimp scampi</span><span class="price">34</span></div><p>Six jumbo shrimp in lemon and garlic white wine sauce, your choice of pasta</p></li>
+</ul></section>
+<section class="course"><h3>Steak and chops</h3><ul>
+<li><div class="row"><span class="dish">Filet Angelina</span><span class="price">54</span></div><p>8oz filet mignon, Gorgonzola, port wine reduction</p></li>
+<li><div class="row"><span class="dish">Delmonico</span><span class="price">59</span></div><p>20oz bone-in ribeye, beer-battered onion rings</p></li>
+<li><div class="row"><span class="dish">Filet mignon, 6oz / 8oz</span><span class="price">42 / 49</span></div><p>Center cut Black Angus beef</p></li>
+<li><div class="row"><span class="dish">New York strip</span><span class="price">49</span></div><p>14oz center cut</p></li>
+<li><div class="row"><span class="dish">Chef reserve sizzling garlic steak</span><span class="price">41</span></div><p>12oz choice sirloin, garlic butter sauce, served in a cast iron skillet</p></li>
+<li><div class="row"><span class="dish">Prime pork chop</span><span class="price">35</span></div><p>16oz broiled bone-in chop, Granny Smith apple brandy sauce</p></li>
+<li><div class="row"><span class="dish">Broiled Australian rack of lamb</span><span class="price">47</span></div><p>Dijon crusted</p></li>
+<li><div class="row"><span class="dish">Maple Leaf duck breast</span><span class="price">36</span></div><p>Pan-roasted, port wine reduction</p></li>
+</ul></section>
+<section class="course"><h3>Chicken and veal</h3><p class="note">Chicken / veal</p><ul>
+<li><div class="row"><span class="dish">Milanese</span><span class="price">27 / 32</span></div><p>Breaded cutlet, baby arugula, Parmigiana, lemon brulé</p></li>
+<li><div class="row"><span class="dish">Parmigiana</span><span class="price">27 / 32</span></div><p>Tomato sauce, mozzarella, Parmigiana, pasta</p></li>
+<li><div class="row"><span class="dish">Alla vodka</span><span class="price">32 / 37</span></div><p>Breaded cutlet, melted mozzarella, pasta in vodka blush sauce</p></li>
+<li><div class="row"><span class="dish">Alla Lucca</span><span class="price">32 / 37</span></div><p>Breaded cutlet, prosciutto, baby spinach, provolone, white wine lemon sauce, pasta. Add crabmeat +14</p></li>
+<li><div class="row"><span class="dish">Piccata</span><span class="price">27 / 32</span></div><p>Mushrooms, lemon caper wine sauce</p></li>
+</ul></section>
+<section class="course"><h3>Pasta choices and additions</h3><p class="note">Capellini, spaghetti, linguine, penne or rigatoni mezze</p><ul>
+<li><div class="row"><span class="dish">Gluten-free penne</span><span class="price">+3</span></div></li>
+<li><div class="row"><span class="dish">Pappardelle</span><span class="price">+3</span></div></li>
+<li><div class="row"><span class="dish">Gnocchi or cheese tortellini</span><span class="price">+4</span></div></li>
+<li><div class="row"><span class="dish">House-made meatballs</span><span class="price">+6.5</span></div></li>
+<li><div class="row"><span class="dish">Grilled chicken</span><span class="price">+7</span></div></li>
+<li><div class="row"><span class="dish">Sautéed shrimp</span><span class="price">+10</span></div></li>
+<li><div class="row"><span class="dish">Sautéed crabmeat</span><span class="price">+14</span></div></li>
+</ul></section>
+<section class="course"><h3>Steak additions and sides</h3><ul>
+<li><div class="row"><span class="dish">Four sautéed jumbo shrimp</span><span class="price">10</span></div></li>
+<li><div class="row"><span class="dish">Gorgonzola cheese</span><span class="price">3</span></div></li>
+<li><div class="row"><span class="dish">Port wine reduction</span><span class="price">4</span></div></li>
+<li><div class="row"><span class="dish">Lump crabmeat</span><span class="price">14</span></div></li>
+<li><div class="row"><span class="dish">Crab cake</span><span class="price">15</span></div></li>
+<li><div class="row"><span class="dish">Baked potato</span><span class="price">5</span></div></li>
+<li><div class="row"><span class="dish">Sautéed spinach</span><span class="price">7</span></div></li>
+<li><div class="row"><span class="dish">Sautéed seasoned mushrooms</span><span class="price">7</span></div></li>
+<li><div class="row"><span class="dish">Seasoned roasted broccoli</span><span class="price">7</span></div></li>
+</ul></section></div>
+    <p class="menu-foot"><a href="menus/dinner.pdf">Print the dinner menu (PDF)</a></p>
+  </div>
+  <div role="tabpanel" id="p-lunch" aria-labelledby="t-lunch">
+    <p class="menu-intro">Seniors take 15% off all food Sunday to Thursday, noon to 3pm, dine in only.</p>
+    <div class="courses"><section class="course"><h3>Appetizers</h3><ul>
+<li><div class="row"><span class="dish">Buffalo cauliflower</span><span class="price">14</span></div><p>Topped with Gorgonzola</p></li>
+<li><div class="row"><span class="dish">Baked brie</span><span class="price">18</span></div><p>Fresh fruit, crostini, orange brandy glaze</p></li>
+<li><div class="row"><span class="dish">Yuengling beer battered shrimp</span><span class="price">14</span></div></li>
+<li><div class="row"><span class="dish">Buffalo wings</span><span class="price">15</span></div><p>Hot, mild or honey hot</p></li>
+<li><div class="row"><span class="dish">Chicken quesadilla</span><span class="price">18</span></div><p>Cheddar jack, jalapeño, salsa, sour cream</p></li>
+<li><div class="row"><span class="dish">Baked Maryland crab dip</span><span class="price">19</span></div><p>Tri-colored tortilla chips and celery</p></li>
+<li><div class="row"><span class="dish">Nachos</span><span class="price">13</span></div><p>Cheddar jack, black olives, lettuce, tomatoes, salsa. Add grilled chicken +6</p></li>
+<li><div class="row"><span class="dish">Campagnola fried calamari</span><span class="price">17</span></div><p>Hot and sweet peppers, marinara, lemon aioli</p></li>
+<li><div class="row"><span class="dish">Ed’s long hots</span><span class="price">13</span></div><p>Sun-dried tomato cream cheese, applewood smoked bacon</p></li>
+<li><div class="row"><span class="dish">Mozzarella sticks</span><span class="price">9</span></div></li>
+<li><div class="row"><span class="dish">Beer-battered onion rings</span><span class="price">11</span></div><p>Horseradish sauce</p></li>
+<li><div class="row"><span class="dish">Campagnola fries</span><span class="price">12</span></div><p>Provolone, bacon, brown gravy</p></li>
+<li><div class="row"><span class="dish">Chicken fingers and fries</span><span class="price">14</span></div><p>Honey mustard or BBQ. Buffalo style +1.5</p></li>
+</ul></section>
+<section class="course"><h3>House-made soups</h3><p class="note">Cup / bowl</p><ul>
+<li><div class="row"><span class="dish">Soup of the day</span><span class="price">6 / 9</span></div></li>
+<li><div class="row"><span class="dish">Pasta e fagioli</span><span class="price">6 / 9</span></div></li>
+<li><div class="row"><span class="dish">Crab du jour</span><span class="price">8 / 12</span></div></li>
+<li><div class="row"><span class="dish">French onion crock</span><span class="price">10</span></div></li>
+</ul></section>
+<section class="course"><h3>Gourmet salads</h3><p class="note">Add chicken +7, steak +9, sesame tuna +8, crab cake +15, broiled salmon +7.5, broiled shrimp +9</p><ul>
+<li><div class="row"><span class="dish">Caesar salad</span><span class="price">12</span></div><p>House-made dressing</p></li>
+<li><div class="row"><span class="dish">Garden salad</span><span class="price">10</span></div><p>Carrots, cucumbers, tomatoes</p></li>
+<li><div class="row"><span class="dish">Milano salad</span><span class="price">13</span></div><p>Bacon, smoked mozzarella, sundried tomato, honey mustard</p></li>
+<li><div class="row"><span class="dish">Greek salad</span><span class="price">13</span></div><p>Kalamata olives, feta, red wine vinaigrette</p></li>
+<li><div class="row"><span class="dish">Lettuce wedge</span><span class="price">9</span></div><p>Iceberg, bacon, fresh tomato, bleu cheese</p></li>
+<li><div class="row"><span class="dish">Indian Mills salad</span><span class="price">13</span></div><p>Mixed greens, dried cranberries, goat cheese, walnuts, red wine vinaigrette</p></li>
+</ul></section>
+<section class="course"><h3>Burgers</h3><p class="note">8oz handmade Black Angus, with fries, lettuce, tomato and onion</p><ul>
+<li><div class="row"><span class="dish">Rodeo burger</span><span class="price">18</span></div><p>Applewood bacon, smoked BBQ sauce, cheddar</p></li>
+<li><div class="row"><span class="dish">The steakhouse</span><span class="price">18</span></div><p>Mushrooms, Swiss, onion ring, A-1 sauce</p></li>
+<li><div class="row"><span class="dish">Bacon and Gorgonzola</span><span class="price">18</span></div></li>
+<li><div class="row"><span class="dish">Classic cheeseburger</span><span class="price">17</span></div><p>American, provolone, Swiss or mozzarella</p></li>
+</ul></section>
+<section class="course"><h3>Pizza</h3><p class="note">Hand tossed with our homemade dough</p><ul>
+<li><div class="row"><span class="dish">Greek</span><span class="price">18</span></div><p>Kalamata olives, feta, fresh tomato, baby arugula, olive oil</p></li>
+<li><div class="row"><span class="dish">Margherita</span><span class="price">14</span></div><p>Light sauce, fresh mozzarella, basil, extra virgin olive oil</p></li>
+<li><div class="row"><span class="dish">Buffalo chicken</span><span class="price">18</span></div><p>Blue cheese and chicken breast tossed in Buffalo sauce</p></li>
+<li><div class="row"><span class="dish">Paesano</span><span class="price">17</span></div><p>Italian sausage, pepperoni, plum tomato sauce, mozzarella, Parmesan</p></li>
+<li><div class="row"><span class="dish">Hoagie pizza</span><span class="price">22</span></div><p>White pizza, lettuce, tomatoes, red onions, black olives, grilled chicken</p></li>
+<li><div class="row"><span class="dish">Create your combination</span><span class="price">12</span></div><p>Cheese pizza. Toppings +1 each, chicken +6</p></li>
+</ul></section>
+<section class="course"><h3>Sandwiches</h3><p class="note">With french fries. Swap for vegetable medley, dinner salad or onion rings +2.5</p><ul>
+<li><div class="row"><span class="dish">Roasted prime rib</span><span class="price">19.5</span></div><p>Our #1 best seller. Sliced prime rib, long Italian roll, provolone, horseradish sauce</p></li>
+<li><div class="row"><span class="dish">Fresh crab cake</span><span class="price">21</span></div><p>Lump crabmeat, round roll, tartar sauce</p></li>
+<li><div class="row"><span class="dish">Kickin’ chicken</span><span class="price">18</span></div><p>Grilled Cajun chicken, cherry pepper relish, pepper jack, roasted peppers, chipotle mayonnaise, toasted sourdough</p></li>
+<li><div class="row"><span class="dish">Filet mignon</span><span class="price">19</span></div><p>Filet tips, fried onions, portabella mushrooms, horseradish sauce, long Italian roll</p></li>
+<li><div class="row"><span class="dish">Oakshade chicken</span><span class="price">18</span></div><p>Grilled chicken, honey mustard, bacon, Swiss, lettuce, tomato</p></li>
+<li><div class="row"><span class="dish">Turkey BLT wrap</span><span class="price">17</span></div><p>Smoked turkey, bacon, lettuce, tomato, sun-dried tomato mayonnaise</p></li>
+<li><div class="row"><span class="dish">Buffalo chicken wrap</span><span class="price">17</span></div><p>Hot sauce, blue cheese dressing, lettuce, tomato</p></li>
+<li><div class="row"><span class="dish">Blackened tuna</span><span class="price">19</span></div><p>Seared yellowfin in Cajun spice, toasted sourdough, lettuce, tomato, citrus mayonnaise</p></li>
+<li><div class="row"><span class="dish">Parmesan: meatball / chicken / veal</span><span class="price">16 / 17 / 18</span></div><p>Tomato sauce, melted mozzarella, toasted long Italian roll</p></li>
+</ul></section>
+<section class="course"><h3>Italian specialties</h3><p class="note">Until 3pm. Pasta lunches include a salad and your choice of pasta</p><ul>
+<li><div class="row"><span class="dish">Broiled Jail Island salmon</span><span class="price">25</span></div><p>Lemon caper wine sauce, sautéed vegetable medley</p></li>
+<li><div class="row"><span class="dish">Pasta pomodoro</span><span class="price">21</span></div><p>Plum tomatoes, garlic, basil, extra virgin olive oil</p></li>
+<li><div class="row"><span class="dish">Pasta marinara</span><span class="price">20</span></div><p>Sautéed garlic, virgin olive oil, plum tomatoes</p></li>
+<li><div class="row"><span class="dish">Chicken Parmesan</span><span class="price">25</span></div></li>
+<li><div class="row"><span class="dish">Eggplant Parmesan</span><span class="price">22</span></div></li>
+<li><div class="row"><span class="dish">Classic Bolognese</span><span class="price">22</span></div><p>Ground sirloin, light sauce, basil, Parmesan</p></li>
+<li><div class="row"><span class="dish">A la vodka</span><span class="price">21</span></div><p>Plum tomatoes and onion in a blush sauce</p></li>
+<li><div class="row"><span class="dish">Stuffed shells</span><span class="price">19</span></div></li>
+<li><div class="row"><span class="dish">Aglio e olio</span><span class="price">20</span></div><p>Fresh garlic, extra virgin olive oil</p></li>
+<li><div class="row"><span class="dish">Ravioli</span><span class="price">20</span></div><p>Ricotta ravioli, homemade tomato sauce</p></li>
+<li><div class="row"><span class="dish">Pasta Campagnola</span><span class="price">22</span></div><p>Prosciutto, diced onion, green peas, light cream sauce, Parmesan</p></li>
+<li><div class="row"><span class="dish">Classic spaghetti and meatballs</span><span class="price">22</span></div></li>
+</ul></section>
+<section class="course"><h3>Lunch pasta additions</h3><ul>
+<li><div class="row"><span class="dish">Gluten-free penne or pappardelle</span><span class="price">+3</span></div></li>
+<li><div class="row"><span class="dish">Gnocchi or cheese tortellini</span><span class="price">+4</span></div></li>
+<li><div class="row"><span class="dish">House meatballs</span><span class="price">+6.5</span></div></li>
+<li><div class="row"><span class="dish">Sautéed chicken</span><span class="price">+7</span></div></li>
+<li><div class="row"><span class="dish">Sautéed shrimp</span><span class="price">+9</span></div></li>
+<li><div class="row"><span class="dish">Sautéed crabmeat</span><span class="price">+14</span></div></li>
+</ul></section></div>
+    <p class="menu-foot"><a href="menus/lunch-and-bar.pdf">Print the lunch and bar menu (PDF)</a></p>
+  </div>
+  <div role="tabpanel" id="p-family" aria-labelledby="t-family">
+    <p class="menu-intro">Carry-out only, Sunday to Thursday, 4pm to 7pm. Call ahead at <a href="tel:+16092680600">(609) 268-0600</a>. No substitutions.</p>
+    <div class="courses"><section class="course"><h3>Family style meals</h3><p class="note">Each feeds 4 to 6, with house salad and house-made Italian bread</p><ul>
+<li><div class="row"><span class="dish">Grilled chicken</span><span class="price">65</span></div><p>House-marinated organic chicken breast, roasted potatoes, sautéed vegetable medley</p></li>
+<li><div class="row"><span class="dish">Chicken parmigiana</span><span class="price">49.95</span></div><p>Freshly breaded cutlet, tomato sauce, Grande mozzarella, penne</p></li>
+<li><div class="row"><span class="dish">Penne alla vodka</span><span class="price">39.95</span></div><p>Our vodka blush sauce</p></li>
+<li><div class="row"><span class="dish">Ravioli</span><span class="price">36.95</span></div><p>20 large ricotta ravioli, house-made tomato sauce</p></li>
+<li><div class="row"><span class="dish">Tortellini Campagnola</span><span class="price">45.95</span></div><p>Sautéed prosciutto and onion, peas, light cream sauce</p></li>
+<li><div class="row"><span class="dish">Pasta and meatballs</span><span class="price">39.95</span></div><p>8 large meatballs, penne or spaghetti, house-made tomato sauce</p></li>
+</ul></section>
+<section class="course"><h3>Add to a family meal</h3><ul>
+<li><div class="row"><span class="dish">Four large meatballs</span><span class="price">9.95</span></div></li>
+<li><div class="row"><span class="dish">Sliced organic chicken breast</span><span class="price">15.95</span></div></li>
+<li><div class="row"><span class="dish">Ten house-made mini cannoli</span><span class="price">14.95</span></div></li>
+<li><div class="row"><span class="dish">Creamy balsamic dressing, pint</span><span class="price">5</span></div></li>
+</ul></section></div>
+  </div>
+  <div role="tabpanel" id="p-catering" aria-labelledby="t-catering">
+    <p class="menu-intro">Prices serve 20 guests. To order, or for a special request, call <a href="tel:+16092680600">(609) 268-0600</a> and ask for Chef Michael.</p>
+    <div class="courses"><section class="course"><h3>Appetizers</h3><ul>
+<li><div class="row"><span class="dish">Antipasto</span><span class="price">120</span></div><p>Olives, roasted peppers, fresh mozzarella, sharp provolone, prosciutto, marinated vegetables</p></li>
+<li><div class="row"><span class="dish">Bruschetta</span><span class="price">60</span></div></li>
+<li><div class="row"><span class="dish">Fried calamari</span><span class="price">90</span></div></li>
+<li><div class="row"><span class="dish">Roasted peppers and fresh mozzarella</span><span class="price">75</span></div></li>
+<li><div class="row"><span class="dish">Shrimp cocktail</span><span class="price">150</span></div><p>60 jumbo shrimp, cocktail sauce, lemon wedges</p></li>
+<li><div class="row"><span class="dish">Garlic shrimp</span><span class="price">150</span></div><p>60 jumbo shrimp with Old Bay and garlic, chilled</p></li>
+</ul></section>
+<section class="course"><h3>Salads</h3><ul>
+<li><div class="row"><span class="dish">House salad</span><span class="price">65</span></div><p>Romaine and spring mix, plum tomatoes, carrots, cucumbers. Creamy Italian, house balsamic, or oil and vinegar</p></li>
+<li><div class="row"><span class="dish">Caesar salad</span><span class="price">70</span></div><p>Romaine, croutons, Parmesan, house Caesar dressing</p></li>
+</ul></section>
+<section class="course"><h3>Pasta</h3><ul>
+<li><div class="row"><span class="dish">Pasta Campagnola</span><span class="price">92</span></div><p>Prosciutto, diced onion, green peas, light cream sauce, Parmesan, penne</p></li>
+<li><div class="row"><span class="dish">Alla vodka</span><span class="price">80</span></div><p>Penne in vodka blush sauce</p></li>
+<li><div class="row"><span class="dish">Stuffed shells</span><span class="price">80</span></div><p>24 ricotta-stuffed shells, house-made sauce</p></li>
+<li><div class="row"><span class="dish">Baked penne</span><span class="price">90</span></div><p>Ricotta, tomato sauce, melted mozzarella</p></li>
+<li><div class="row"><span class="dish">Ricotta cheese ravioli</span><span class="price">90</span></div><p>40 ravioli, house-made tomato sauce</p></li>
+<li><div class="row"><span class="dish">Shrimp fra diavolo</span><span class="price">140</span></div><p>40 jumbo shrimp, lightly spicy marinara, penne or linguine</p></li>
+</ul></section>
+<section class="course"><h3>Entrees</h3><ul>
+<li><div class="row"><span class="dish">Chicken parmigiana</span><span class="price">110</span></div><p>20 large chicken breasts, tomato sauce, mozzarella</p></li>
+<li><div class="row"><span class="dish">Chicken Marsala</span><span class="price">120</span></div><p>Button mushrooms, Florio Marsala wine, brown sauce</p></li>
+<li><div class="row"><span class="dish">Chicken piccata</span><span class="price">115</span></div><p>Button mushrooms, capers, white wine lemon sauce finished with cream and cheese</p></li>
+<li><div class="row"><span class="dish">Chicken and shrimp Capri</span><span class="price">160</span></div><p>Jumbo shrimp, chicken breast, plum tomatoes, baby spinach, garlic scampi sauce</p></li>
+<li><div class="row"><span class="dish">Italian meatballs</span><span class="price">110</span></div><p>30 large meatballs, house-made tomato sauce</p></li>
+<li><div class="row"><span class="dish">Sausage and peppers</span><span class="price">125</span></div><p>Mild Italian sausage, bell peppers, onions, marinara. One week’s notice, full tray only</p></li>
+<li><div class="row"><span class="dish">Hot roast beef</span><span class="price">130</span></div><p>6lb Italian seasoned roast beef, brown gravy. One week’s notice, full tray only</p></li>
+<li><div class="row"><span class="dish">Breaded chicken tenders</span><span class="price">80</span></div><p>35 pieces</p></li>
+</ul></section>
+<section class="course"><h3>Seafood</h3><ul>
+<li><div class="row"><span class="dish">Alaskan cod</span><span class="price">145</span></div><p>Broiled, Cajun, lemon-pepper or scampi</p></li>
+<li><div class="row"><span class="dish">Salmon</span><span class="price">125</span></div><p>Broiled, Cajun, lemon-pepper, scampi or orange-ginger glaze</p></li>
+<li><div class="row"><span class="dish">Jumbo sea scallops</span><span class="price">160</span></div><p>Broiled, Cajun, lemon-pepper or scampi</p></li>
+</ul></section>
+<section class="course"><h3>Buffet sides</h3><ul>
+<li><div class="row"><span class="dish">String bean almondine</span><span class="price">70</span></div></li>
+<li><div class="row"><span class="dish">Roasted red bliss potatoes</span><span class="price">70</span></div></li>
+<li><div class="row"><span class="dish">Au gratin potato</span><span class="price">120</span></div></li>
+<li><div class="row"><span class="dish">Macaroni and cheese</span><span class="price">90</span></div></li>
+<li><div class="row"><span class="dish">Pizza bread, 14 inch box</span><span class="price">20</span></div></li>
+</ul></section></div>
+  </div>
+  <p class="allergy">Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions.</p>
+</section>
+
+<section class="parties" id="parties" aria-labelledby="parties-h">
+  <div>
+    <h2 id="parties-h">Bring up to 100 people</h2>
+    <p class="lede">Reserve the entire dining room for your event. We have packages ready to go, or we’ll customize the menu to suit you.</p>
+    <p>Hosting at home? We’ll cook it and you pick it up freshly made. Local delivery is available on request.</p>
+    <div class="actions">
+      <a class="btn btn-yellow" href="tel:+16092680600">Call (609) 268-0600</a>
+      <a class="btn btn-line" href="#menu" data-tab="t-catering">See the catering menu</a>
+    </div>
+  </div>
+  <ul class="occasions">
+    <li>Rehearsal dinners</li><li>Small receptions</li><li>Bridal showers</li><li>Baby showers</li><li>Christenings</li><li>Birthdays</li><li>Retirements</li><li>Work parties</li><li>Funerals</li>
+  </ul>
+</section>
+
+<section class="story" id="story" aria-labelledby="story-h">
+  <div class="story-intro">
+    <h2 id="story-h">From Carini, Sicily, to Oakshade Road</h2>
+    <p class="lede">Peter and Tony Sparacio were born in a small town in Sicily and learned the business in their family’s Brooklyn pizza shops. Their mother made many of the Italian sauces and the homemade soups.</p>
+    <figure><img src="images/sparacio-family.webp" width="229" height="185" alt="Peter and Tony Sparacio with their mother" loading="lazy"><figcaption>Peter and Tony with their mother</figcaption></figure>
+    <figure><img src="images/chef-michael.webp" width="276" height="300" alt="Chef Michael Nuciglio in the kitchen" loading="lazy"><figcaption>Executive Chef Michael Nuciglio, who has run the kitchen since we opened. He believes food brings families together.</figcaption></figure>
+  </div>
+  <ol class="years">
+    <li><b>1976</b><p>The family buys its first Riviera pizzeria, in Medford Lakes.</p></li>
+    <li><b>1991</b><p>The brothers turn the Red Rooster deli in Medford into Riviera 2.</p></li>
+    <li><b>2005</b><p>They buy the old Country Side Inn in Shamong and remodel it, doing much of the work themselves.</p></li>
+    <li><b>2006</b><p>La Campagnola opens its doors.</p></li>
+  </ol>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <img src="images/building.webp" width="2000" height="916" alt="La Campagnola’s yellow two-story building on Oakshade Road" loading="lazy">
+  <div class="visit-grid">
+    <div>
+      <h2 id="visit-h">Look for the yellow building</h2>
+      <address>439 Oakshade Road<br>Shamong, NJ 08088<br><a href="tel:+16092680600">(609) 268-0600</a></address>
+      <div class="actions">
+        <a class="btn btn-red" href="https://www.opentable.com/restref/client/?restref=102364">Reserve a table</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=La+Campagnola+439+Oakshade+Road+Shamong+NJ+08088">Get directions</a>
+      </div>
+    </div>
+    <table class="hours">
+      <caption>Hours</caption>
+      <tbody>
+        <tr data-days="1 2"><th scope="row">Monday and Tuesday</th><td>4pm to 11pm</td></tr>
+        <tr data-days="3 4"><th scope="row">Wednesday and Thursday</th><td>Noon to 11pm</td></tr>
+        <tr data-days="5 6"><th scope="row">Friday and Saturday</th><td>Noon to midnight</td></tr>
+        <tr data-days="0"><th scope="row">Sunday</th><td>Noon to 11pm</td></tr>
+      </tbody>
+    </table>
+    <div class="quotes">
+      <blockquote><p>Always good food and service. It’s a great atmosphere for date night.</p><cite>Sher V</cite></blockquote>
+      <blockquote><p>Great food for lunch and dinner! Also great service from servers and bartenders! Love it at LC!</p><cite>Barb M</cite></blockquote>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="foot-mark" aria-hidden="true">La Campagnola</p>
+  <div class="foot-row">
+    <p>© 2026 La Campagnola Restaurant and Bar</p>
+    <p><a href="https://www.facebook.com/LaCampagnola">Facebook</a> <a href="https://www.yelp.com/biz/la-campagnola-shamong">Yelp</a> <a href="https://www.tripadvisor.com/Restaurant_Review-g46816-d2190258-Reviews-La_Campangola_Restaurant_and_Bar-Shamong_New_Jersey.html">Tripadvisor</a></p>
+  </div>
+</footer>
+
+<nav class="thumb" aria-label="Quick actions">
+  <a href="tel:+16092680600">Call</a><a href="#menu">Menu</a><a class="hot" href="https://www.opentable.com/restref/client/?restref=102364">Reserve</a>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
